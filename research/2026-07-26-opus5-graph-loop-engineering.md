@@ -1,6 +1,6 @@
 # Research digest — Opus 5, graph engineering, loop engineering
 
-**Date:** 2026-07-26 · Backs the design of [protocols/forge](../protocols/forge/).
+**Date:** 2026-07-26 · Backs the design of [workflows/forge](../workflows/forge/).
 
 ## Opus 5 vs Fable 5
 

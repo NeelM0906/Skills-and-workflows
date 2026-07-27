@@ -41,7 +41,7 @@ Then in any Claude Code session running Fable: `/plan-build-review <task>`, or s
 
 Both exist in this bank; they solve different sessions:
 
-| | plan-build-review | [FORGE](../../protocols/forge/) |
+| | plan-build-review | [FORGE](../../workflows/forge/) |
 |---|---|---|
 | Session model | Requires a **Fable** main session (model tiering is the point) | Any model; user policy all-Opus |
 | State | Conversation + a plan file | Repo-local `forge/` files — resumable across days |
