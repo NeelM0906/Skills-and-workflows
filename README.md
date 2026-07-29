@@ -21,4 +21,5 @@ Each entry is self-contained: its own README, design doc where applicable, insta
 - **`skills/<name>/`** for standalone skills: `SKILL.md`, `README.md`, `install.sh`.
 - **`research/`** for notes, named `YYYY-MM-DD-<topic>.md`.
 - **Install:** everything installs by copying into `~/.claude/skills/` — no symlinks, no build step. Run the entry's `install.sh` or copy manually.
+- **Runtime state is user-specific, never committed.** Entries that keep state in your working repo write it to a git-ignored directory. FORGE's `forge/` directory (STATE.md, PLAN.md, HANDOFF.md, the night-shift diary, parked questions) is one person's ledger for one task — ignore it (`echo 'forge/' >> .git/info/exclude`, or `.gitignore` if the whole team uses FORGE) and keep it out of pushes. Commits carry code and tests only.
 - **Docs:** every skill's `SKILL.md` is the source of truth; READMEs summarize but never contradict them.

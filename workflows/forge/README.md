@@ -64,7 +64,7 @@ cd your-project          # any repo
 /forge add magic-link login
 ```
 
-The foreman creates `forge/` (the audit trail: STATE.md, BRIEF.md, PLAN.md, HANDOFF.md, progress.md, log.md, QUESTIONS.md, REVIEW.md) and walks you through the lane. You read HANDOFF.md, reply "signed", run `/forge-loop` — or `/loop /forge-loop` for a true walk-away overnight run — and wake up to commits per green task, a diary, parked questions, and an adversarial review.
+The foreman creates `forge/` (the audit trail: STATE.md, BRIEF.md, PLAN.md, HANDOFF.md, progress.md, log.md, QUESTIONS.md, REVIEW.md) and walks you through the lane. **`forge/` is user-specific and never gets pushed** — see below. You read HANDOFF.md, reply "signed", run `/forge-loop` — or `/loop /forge-loop` for a true walk-away overnight run — and wake up to commits per green task, a diary, parked questions, and an adversarial review.
 
 Other entrances:
 
@@ -74,6 +74,24 @@ Other entrances:
 /forge audit routes for missing auth   → AUDIT (graph fan-out + 3-vote verify → REPORT.md)
 /forge                                 → "where was I?" — resumes any in-flight task
 ```
+
+## `forge/` is yours — keep it out of the repo
+
+The `forge/` directory FORGE creates in your project is **user-specific working state**, not a project deliverable: your task ledger, your night-shift diary, your parked questions. Git-ignore it and never push it.
+
+The foreman does this for you when it creates `forge/`, defaulting to the local-only exclude file so it does not touch a file your team shares:
+
+```bash
+echo 'forge/' >> .git/info/exclude   # local to your clone, never pushed
+```
+
+If everyone on the team uses FORGE, put it in the shared ignore list instead — that one *is* a committed change:
+
+```bash
+echo 'forge/' >> .gitignore
+```
+
+Already committed a `forge/` directory by accident? `git rm -r --cached forge/` untracks it while leaving your files on disk.
 
 ## Command reference
 

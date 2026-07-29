@@ -1,0 +1,4 @@
+# FORGE runtime state, if a FORGE task is ever run inside this repo.
+# Anchored to the root on purpose: a bare `forge/` would also match
+# workflows/forge/, which is the source of the protocol and IS tracked.
+/forge/
