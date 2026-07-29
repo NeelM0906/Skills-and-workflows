@@ -44,7 +44,7 @@ Both exist in this bank; they solve different sessions:
 | | plan-build-review | [FORGE](../../workflows/forge/) |
 |---|---|---|
 | Session model | Requires a **Fable** main session (model tiering is the point) | Any model; user policy all-Opus |
-| State | Conversation + a plan file | Repo-local `forge/` files — resumable across days |
+| State | Conversation + a plan file | Repo-local `forge/` files (git-ignored, user-specific) — resumable across days |
 | Attended? | Interactive with a user checkpoint, then runs | Built for signed-handoff **overnight** runs |
 | Best for | A work item you'll see through in one sitting, with maximum scrutiny per token | Multi-day pipelines, walk-away loops, audits, and task routing (bug/feature/rework lanes) |
 

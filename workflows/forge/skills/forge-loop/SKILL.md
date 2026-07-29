@@ -42,7 +42,8 @@ Protocol:
 1. Write the test from the test contract first if it doesn't exist. Run it — it must FAIL before you implement.
 2. Implement. Match surrounding code conventions.
 3. Run the test contract, then the objective function from HANDOFF.md.
-4. GREEN → commit (`<type>: <task title> (T<n>)`), then append your diary entry.
+4. GREEN → commit (`<type>: <task title> (T<n>)`) — stage code and tests only,
+   NEVER forge/ (it is git-ignored user state) — then append your diary entry.
    RED → append the failure verbatim to forge/log.md, try ONE more fix informed
    by the failure. Still red → revert uncommitted changes, park the task in
    forge/QUESTIONS.md (what you tried, exact error, what a human must decide),

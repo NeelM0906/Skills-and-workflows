@@ -18,6 +18,11 @@ A single protocol that routes every coding task — new features, bug fixes, arc
 
 ### Artifacts (repo-local `forge/` directory)
 
+`forge/` lives in the working repo but is **never committed** — it is per-user
+working state (one person's ledger, diary, and parked questions), so the foreman
+git-ignores it on creation (`.git/info/exclude` by default, `.gitignore` when the
+whole team uses FORGE). Commits carry code and tests only.
+
 | File | Written by | Purpose |
 |---|---|---|
 | `STATE.md` | every command | Foreman's ledger: lane, phase, next command, timestamps |
